@@ -1,0 +1,27 @@
+{
+  "title": "TEST - GitHub to Zenodo sandbox",
+  "upload_type": "software",
+  "version": "0.0.1",
+  "access_right": "open",
+  "license": "mit",
+  "creators": [
+    {
+      "name": "Carberry, Josiah",
+      "affiliation": "Test affiliation",
+      "orcid": "0000-0002-1825-0097"
+    },
+    {
+      "name": "Test, Author",
+      "affiliation": "Test affiliation"
+    }
+  ],
+  "description": "<p>Test record. No research content.</p>",
+  "keywords": ["test"],
+  "related_identifiers": [
+    {
+      "identifier": "10.3233/FAIA210058",
+      "relation": "references",
+      "resource_type": "publication-conferencepaper"
+    }
+  ]
+}
